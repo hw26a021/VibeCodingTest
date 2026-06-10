@@ -1,0 +1,6 @@
+{
+  "name": "Territory Flag Game",
+  "description": "A tactical hex-grid strategy game of capturing flags and expanding your territory against AI opponents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
